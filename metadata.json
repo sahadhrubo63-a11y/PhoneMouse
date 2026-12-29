@@ -1,0 +1,6 @@
+{
+  "name": "ফোন মাউস — Bluetooth TV Mouse",
+  "description": "ফোনকে Bluetooth মাউসে পরিণত করার একটি সম্পূর্ণ HTML-ভিত্তিক ট্র্যাকপ্যাড, লেফট/রাইট ক্লিক বাটন এবং টিভি কার্সর প্রিভিউ টুল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
